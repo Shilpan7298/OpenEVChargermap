@@ -1,5 +1,10 @@
 # India: EV charging data sources
 
+**Coverage plan, largest gain first:** (1) confirm BEE reuse and enable the BEE import: ~29,000 sites against
+~1,850 in OCM today; (2) data sharing agreements with the networks BEE under-reports (see OPERATORS.md:
+ChargeZone, Statiq, Adani TotalEnergies, Mahindra, Bolt.Earth, MG/Kia app partners) or one agreement with a
+roaming hub; (3) state utilities' own lists where openly licensed; (4) UEI/UBC once its terms allow it.
+
 Catalogue of known sources of Indian public charging station data, what they contain, and whether OCM can use
 them. Last reviewed: 2026-12-05. Update this file whenever a source is added, changes or is ruled out.
 
@@ -18,6 +23,14 @@ redistribute).
 | FAME-II sanctioned vs. operational stations (Parliament answers, e.g. [heavyindustries.gov.in rsauq3911](https://www.heavyindustries.gov.in/sites/default/files/2026-03/rsauq3911.pdf)) | Ministry of Heavy Industries | State/city-level counts | PDF | **reference only** |
 | State Nodal Agencies (list: [State Nodal Agency for EV.xlsx](https://beeindia.gov.in/WriteReadData/RTF1984/State%20Nodal%20Agency%20for%20EV.xlsx)) | State energy departments / DISCOMs | Some publish their own station lists or maps (e.g. Delhi's EV portal) | Varies | **candidate**: check each state's licence; these overlap with the BEE list, so only add one that is more current or detailed |
 | Unified Energy Interface (UEI) / Unified Bharat e-Charge (UBC) | FIDE / UEI Alliance, NPCI | Beckn-protocol network where operators publish live discovery data | API (Beckn) | **candidate**: needs a network participant registration and terms that allow redistribution. A Beckn importer would cover every participating operator at once |
+
+## Third-party compilations
+
+| Source | Content | Status |
+| --- | --- | --- |
+| [EV Charge India / reclaimchennai/india-ev-charging-dataset](https://github.com/reclaimchennai/india-ev-charging-dataset) | 30,601 stations, 224 operators (Dec 2026), merged from 12 sources | **not usable for import**: most records come from commercial apps (Kia/Numocity, MG eHUB, ChargeZone, Ather Grid, Bolt.Earth, ...) whose terms do not allow relicensing, and its ODbL share-alike licence conflicts with OCM's licence. **Use as a benchmark**: it reports OCM holding ~1,847 Indian stations, and lists which networks exist, so it shows where to ask operators for data |
+| [Dataful](https://dataful.in/datasets/23369/) | Re-packaged BEE list | Use BEE directly (this folder) |
+| Google Maps / Places, PlugShare, Chargeprice | Proprietary | **not usable**: terms prohibit copying and redistribution |
 
 ## Operators
 
