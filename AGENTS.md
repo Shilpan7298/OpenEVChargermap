@@ -88,7 +88,8 @@ a provider only *converts* source data into `List<ChargePoint>`; the manager the
 
 OCM publishes everything it holds as open data. Only import a source whose licence permits redistribution
 (open government licences, CC BY/CC0, an OCM data sharing agreement, or written permission). Scraping an
-operator's app or website is **not** a licence. Record the licence and required attribution on the
+operator's app or website is **not** a licence, and neither is Google Maps/Places, PlugShare or any other
+commercial aggregator: never import from them, even if asked. Record the licence and required attribution on the
 `DataProvider` record and in the source catalogue (`Import/Data/<Country>/SOURCES.md`). If a licence is unclear,
 build the importer but leave it `IsProductionReady = false` and out of `EnabledImports`, and say so in your PR.
 
