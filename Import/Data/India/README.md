@@ -16,6 +16,7 @@ Other government and operator sources, and why they are or are not imported, are
 | `bee_public_charging_stations.csv.rejected.csv` | Rows dropped during conversion and why (no operator, missing or out-of-India coordinates) |
 | `SUMMARY.md` | Counts by operator, state, connector label and ownership (generated) |
 | `SOURCES.md` | Catalogue of Indian data sources and their licence status |
+| `OPERATORS.md` | Coverage per operator (Jio-bp, Tata, ChargeZone, Statiq, Adani, Mahindra, ...) and a data request template |
 | `tools/bee_pdf_to_csv.py` | Converts BEE's PDF into the CSV |
 | `tools/summarise.py` | Generates `SUMMARY.md` |
 
